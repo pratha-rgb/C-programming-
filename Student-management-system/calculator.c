@@ -8,7 +8,7 @@ int main()
     scanf("%d",&a);
     printf("Enter operator(+,-,*,/):");
     scanf(" %c", &op);
-    printf("Enter second number: ");
+    printf("Enter second number: gcc");
     scanf("%d",&b);
 
     switch (op)
