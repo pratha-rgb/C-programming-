@@ -167,3 +167,41 @@
 //     return 0;
 // }
 
+// #include<stdio.h>
+// int main(){
+//     int a,b,result;
+//     printf("enter two numbers :");
+//     scanf("%d%d",&a,&b);
+//     result = a/b;
+//     printf("division=%d",result);
+//     return 0;
+// }
+
+// #include<stdio.h>
+// int main(){
+//     int year;
+//     printf("Enter a year: ");
+//     scanf("%d", &year);
+
+//     if ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)) {
+//         printf("%d is a leap year.", year);
+//     } else {
+//         printf("%d is not a leap year.", year);
+//     }
+
+//     return 0;
+// }
+
+#include<stdio.h>
+int main(){
+    int age;
+    printf("Enter your age: ");
+    scanf("%d", &age);
+    
+    if(age >= 18){
+        printf("You are eligible to vote.");
+    } else {
+        printf("You are not eligible to vote.");
+    }
+    return 0;
+}
