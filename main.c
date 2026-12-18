@@ -192,16 +192,50 @@
 //     return 0;
 // }
 
+// #include<stdio.h>
+// int main(){
+//     int age;
+//     printf("Enter your age: ");
+//     scanf("%d", &age);
+    
+//     if(age >= 18){
+//         printf("You are eligible to vote.");
+//     } else {
+//         printf("You are not eligible to vote.");
+//     }
+//     return 0;
+// }
 #include<stdio.h>
 int main(){
-    int age;
-    printf("Enter your age: ");
-    scanf("%d", &age);
-    
-    if(age >= 18){
-        printf("You are eligible to vote.");
-    } else {
-        printf("You are not eligible to vote.");
+    int day;
+    printf("Enter a day number (1-7): ");
+    scanf("%d", &day);
+
+    switch(day) {
+        case 1:
+            printf("Monday");
+            break;
+        case 2:
+            printf("Tuesday");
+            break;
+        case 3:
+            printf("Wednesday");
+            break;
+        case 4:
+            printf("Thursday");
+            break;
+        case 5:
+            printf("Friday");
+            break;
+        case 6:
+            printf("Saturday");
+            break;
+        case 7:
+            printf("Sunday");
+            break;
+        default:
+            printf("Invalid day number.");
     }
+
     return 0;
 }
