@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 🎮 Number Guessing Game
 
 My First C Programming Project
@@ -39,3 +40,7 @@ Author
 Created as my first C programming project while learning programming.
 
 Thank you for visiting my repository! 😊
+=======
+## C-programming-
+First year engineering practicals for C Programming. 
+>>>>>>> 1548860a5c9caae907b5e021a7d544ec8adb74cb

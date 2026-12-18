@@ -1,24 +1,23 @@
 #include <stdio.h>
+int main (){
+    char ch;
+    printf("Enter a character: ");
+    scanf("%c", &ch);
 
-int main() {
-    char str[100];
-    int i, count = 0;
-
-    printf("Enter a string: ");
-    scanf("%s", str);
-
-    for (i = 0; str[i] != '\0'; i++) {
-        if (str[i] == 'a' || str[i] == 'e' ||
-            str[i] == 'i' || str[i] == 'o' ||
-            str[i] == 'u' || str[i] == 'A' ||
-            str[i] == 'E' || str[i] == 'I' ||
-            str[i] == 'O' || str[i] == 'U') {
-            count++;
-        }
+    switch(ch) {
+        case 'a':
+        case 'e':
+        case 'i':
+        case 'o':
+        case 'u':
+        case 'A':
+        case 'E':
+        case 'I':
+        case 'O':
+        case 'U':
+            printf("%c is a vowel.", ch);
+            break;
+        default:
+            printf("%c is a consonant.", ch);
     }
-
-    printf("Total vowels = %d", count);
-
-    return 0;
 }
-

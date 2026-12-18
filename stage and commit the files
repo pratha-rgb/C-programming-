@@ -1,0 +1,68 @@
+[33mcommit 14e11ea8425125a9fad9ea94768df8698de032ea[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;31morigin/master[m[33m)[m
+Merge: d625e31 f76f08c
+Author: pratha <prathakusale8@gmail.com>
+Date:   Fri Dec 18 20:00:36 2026 +0530
+
+    Merge branch 'master' of https://github.com/pratha-rgb/C-programming-
+
+[33mcommit d625e318867b824dfd3dbec2d190cf45319a02b7[m
+Author: pratha <prathakusale8@gmail.com>
+Date:   Fri Dec 18 19:57:52 2026 +0530
+
+    update
+
+[33mcommit a2caad1ddead679d9e99bed744bfd5b1f87ca11a[m
+Author: pratha <prathakusale8@gmail.com>
+Date:   Fri Dec 18 00:20:10 2026 +0530
+
+    Add gitignore
+
+[33mcommit 565e08d19fe555b762e62ee25d7f9f26c9bb2532[m
+Author: pratha <prathakusale8@gmail.com>
+Date:   Thu Dec 17 23:59:03 2026 +0530
+
+    Update C and Python programs
+
+[33mcommit 869ac2f3cb86f1d2e641c9417b42ea2d75801cf6[m
+Author: pratha <prathakusale8@gmail.com>
+Date:   Thu Dec 17 23:46:45 2026 +0530
+
+    Update main.c
+
+[33mcommit 80897b074cb62fcd31b20e211ca19285494dc4f9[m
+Author: pratha <prathakusale8@gmail.com>
+Date:   Tue Dec 15 23:50:42 2026 +0530
+
+    Add C calculator program
+
+[33mcommit f63b7f934ce94dec73376107dca06e77671e45b8[m
+Author: pratha <prathakusale8@gmail.com>
+Date:   Mon Nov 16 16:32:54 2026 +0530
+
+    Added practiceset.py
+
+[33mcommit 7a8a1e8550eef526c661b7c0a3d5554965115db7[m
+Author: pratha <prathakusale8@gmail.com>
+Date:   Wed Nov 11 19:42:37 2026 +0530
+
+    first Pyton project
+
+[33mcommit f76f08c06040c0c7ab9f309fda2e061471662124[m
+Author: pratha_rgb <prathakusale8@gmail.com>
+Date:   Sun Nov 1 16:15:14 2026 +0530
+
+    Create README.md
+    
+    My first C programming project - a simple number guessing game were players guess a random number between 1 and 100 with helpful hints.
+
+[33mcommit 105a1394b41872f911f1168bf2b4347f69e404bb[m
+Author: pratha <prathakusale8@gmail.com>
+Date:   Sun Nov 1 16:01:19 2026 +0530
+
+    Added Number Guessing Game Project
+
+[33mcommit 3f3c1d874224feb6ad27c27de56174b30b956cf3[m
+Author: pratha <prathakusale8@gmail.com>
+Date:   Sun Nov 1 14:53:01 2026 +0530
+
+    initail commit
