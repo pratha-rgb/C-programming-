@@ -1,0 +1,8 @@
+# Ignore all files by default
+*
+
+# Allow main C program
+!main.c
+
+# Allow Git ignore file
+!.gitignore
