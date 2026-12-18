@@ -389,3 +389,4 @@ int main (){
             printf("%c is a consonant.", ch);
     }
 }
+
