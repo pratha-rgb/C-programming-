@@ -366,27 +366,33 @@
 
 //     return 0;
 // }
-#include <stdio.h>
-int main (){
-    char ch;
-    printf("Enter a character: ");
-    scanf("%c", &ch);
+// 
+// #include<stdio.h>
+// int main(){
+//     for (int i=1; i<=5; i++){
+//         printf("HELLO\n");
+//     }
+//     return 0;
+// }
 
-    switch(ch) {
-        case 'a':
-        case 'e':
-        case 'i':
-        case 'o':
-        case 'u':
-        case 'A':
-        case 'E':
-        case 'I':
-        case 'O':
-        case 'U':
-            printf("%c is a vowel.", ch);
-            break;
-        default:
-            printf("%c is a consonant.", ch);
+// #include<stdio.h>
+// int main(){
+//     for (int i=1; i<=5; i++){
+//         printf("%d\n", i);
+//     }
+//     return 0;
+// }
+#include<stdio.h>
+int main(){
+    int num, i;
+    printf("Enter the number: ");
+    scanf("%d",&num);
+    for(i=1; i<=10; i++){
+        printf("%d x %d = %d\n", num, i, num*i);
     }
+    return 0;
 }
+
+
+
 
