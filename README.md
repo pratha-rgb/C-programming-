@@ -7,7 +7,7 @@ This repository contains my C programming practice and projects as I learn the f
 Files
 
 - "main.c" – My C programming practice programs.
-- "main2.c"- continue (C programming )
+- "main2.c"- Continued C programming practice and new programming.
  - "NUMBER_GUESSINGGAME.C"-project.
 
 
