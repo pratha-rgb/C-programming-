@@ -7,7 +7,6 @@ This repository contains my C programming practice and projects as I learn the f
 Files
 
 - "main.c" – My C programming practice programs.
-- "guessing_game.c" – Number Guessing Game.
 
 Topics Covered
 
