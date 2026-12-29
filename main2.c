@@ -112,7 +112,5 @@
 //     i++;}
 //     printf("factorial of%d=%d",fact);
 //     return 0;
-// }
-
 
 
